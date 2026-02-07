@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>San Valentín 💌</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #fbc2eb, #a18cd1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+      width: 320px;
+    }
+
+    h1 {
+      color: #c04ecf;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .si {
+      background: #ff8fcf;
+      color: white;
+    }
+
+    .si:hover {
+      background: #ff5fb2;
+    }
+
+    .no {
+      background: #b39ddb;
+      color: white;
+    }
+
+    .no:hover {
+      background: #9575cd;
+    }
+
+    #mensaje {
+      margin-top: 20px;
+      color: red;
+      font-weight: bold;
+      height: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>¿Quieres ser mi San Valentín? 💖</h1>
+
+    <button class="si" onclick="respuestaSi()">Sí</button>
+    <button class="no" onclick="respuestaNo()">No</button>
+
+    <div id="mensaje"></div>
+  </div>
+
+  <script>
+    function respuestaNo() {
+      document.getElementById("mensaje").textContent = "❌ Respuesta incorrecta";
+    }
+
+    function respuestaSi() {
+      window.location.href = "carta.html";
+    }
+  </script>
+</body>
+</html>
